@@ -13,3 +13,19 @@ SWT バージョン | Eclipse 世代 | 推定 JRE 対応 | 備考
 3.126 | Eclipse 4.14   (2019-12) | JRE 13 | Java 13 での動作確認あり。
 3.130 | Eclipse 4.21   (2021-09) | JRE 17 | Java 17 対応。JDK.javadoc モジュール対応。
 
+実際には、プラットフォーム固有のアーキテクチャが設定されている側のPOMを指定します。
+アーキテクチャによってはサポートしているバージョンは限定されています。以下のリンクを踏んで確認ください。
+
+ArtifactID|対象
+------|-----
+[org.eclipse.swt.win32.win32.aarch64](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.win32.win32.aarch64/)|windows ARM64
+[org.eclipse.swt.win32.win32.x86](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.win32.win32.x86/)|windows 32bit
+[org.eclipse.swt.win32.win32.x86_64](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.win32.win32.x86_64/)|windows AMD64
+[org.eclipse.swt.gtk.linux.aarch64](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.gtk.linux.aarch64/)|Linux ARM64
+[org.eclipse.swt.gtk.linux.x86_64](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.gtk.linux.x86_64/)|Linux Intel 64bit
+[org.eclipse.swt.cocoa.macosx.x86_64](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.cocoa.macosx.x86_64/)|macOS  Intel 64
+[org.eclipse.swt.cocoa.macosx.aarch64](https://repo1.maven.org/maven2/org/eclipse/platform/org.eclipse.swt.cocoa.macosx.aarch64/)|macOS  ARM64
+
+chrombook は開発者モードにすると Linux 仮想マシンが動作し、その環境でSWTを利用することができます。GTK3をサポートするバージョンであればchrombook本体が提供するIMEを利用して、日本語テキスト入力できることを確認しています。
+
+
